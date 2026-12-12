@@ -1,0 +1,32 @@
+name: Klantvraag
+description: Een vraag of wens van een klant.
+title: "Klantvraag: "
+labels: ["vraag"]
+body:
+  - type: input
+    id: klant
+    attributes:
+      label: Welke klant?
+    validations:
+      required: true
+  - type: textarea
+    id: vraag
+    attributes:
+      label: Wat vraagt de klant?
+      description: Zo letterlijk mogelijk, in de woorden van de klant.
+    validations:
+      required: true
+  - type: textarea
+    id: nodig
+    attributes:
+      label: Wat heeft de klant echt nodig?
+      description: Het probleem achter de vraag.
+  - type: input
+    id: tegen-wanneer
+    attributes:
+      label: Tegen wanneer?
+  - type: input
+    id: bron
+    attributes:
+      label: Hoe kwam de vraag binnen?
+      placeholder: Mail, telefoon, op de werf, ...

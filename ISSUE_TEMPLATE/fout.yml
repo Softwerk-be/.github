@@ -1,0 +1,48 @@
+name: Fout
+description: Iets werkt niet zoals het hoort.
+title: "Fout: "
+labels: ["fout"]
+body:
+  - type: textarea
+    id: wat
+    attributes:
+      label: Wat gaat er mis?
+      description: Beschrijf wat je ziet.
+    validations:
+      required: true
+  - type: textarea
+    id: verwacht
+    attributes:
+      label: Wat had er moeten gebeuren?
+    validations:
+      required: true
+  - type: textarea
+    id: stappen
+    attributes:
+      label: Hoe kan ik het zelf zien?
+      description: De stappen, één per regel.
+      placeholder: |
+        1. Ga naar ...
+        2. Klik op ...
+        3. Zie ...
+    validations:
+      required: true
+  - type: input
+    id: wie
+    attributes:
+      label: Bij welke klant of gebruiker?
+  - type: dropdown
+    id: hoe-erg
+    attributes:
+      label: Hoe erg is het?
+      options:
+        - Niemand kan verder werken
+        - Lastig, maar er is een omweg
+        - Klein schoonheidsfoutje
+    validations:
+      required: true
+  - type: textarea
+    id: bijlagen
+    attributes:
+      label: Screenshots of foutmelding
+      description: Geen wachtwoorden of persoonsgegevens plakken.
